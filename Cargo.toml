@@ -20,7 +20,7 @@ edition = "2021"
 # DON'T EDIT THIS!
 [dependencies]
 anyhow = "1.0"                                # error handling
-bytes = "1.10"                                  # helps manage buffers
+bytes = "1.11"                                  # helps manage buffers
 crossterm = "0.29"
 itertools = "0.14"
 regex = "1.11"
